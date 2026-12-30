@@ -34,7 +34,6 @@
         </p>
 
 
-
         <a href="#projects">View Projects</a>
         <a href="Software_Co_op.pdf" target="_blank">Resume</a>
     </header>
@@ -65,14 +64,34 @@
         <h2>Projects</h2>
 
         <article class="project">
-            <h3>Ottawa Pathfinder</h3>
+            <h3>Libya Radio</h3>
 
-            <ul>
-                <li>Built a React and TypeScript route planner over 80,000+ Ottawa intersections from OpenStreetMap.
-                </li>
-                <li>Implemented Dijkstra's algorithm with a custom binary min-heap, plus BFS and DFS.</li>
-                <li>Used Haversine distance to snap clicked map points to their nearest intersections.</li>
+            <ul class="tags">
+                <li>Python</li>
+                <li>Flask</li>
+                <li>Raspberry Pi</li>
+                <li>Linux</li>
+                <li>3D Printing</li>
             </ul>
+
+            <button class="project-toggle" aria-expanded="false">Show details</button>
+
+            <div class="project-details" hidden>
+            <ul>
+                <li>Built a Raspberry Pi internet radio streaming live Libyan stations to a Bluetooth speaker.</li>
+                <li>Developed a Flask web app to control stations and volume from a phone.</li>
+                <li>Lit each station's city on a 3D-printed map using PWM-dimmed LEDs over GPIO.</li>
+                <li>Configured headless Bluetooth audio with PipeWire and auto-start with systemd.</li>
+            </ul>
+            <div class="project-links">
+                <a href="https://youtu.be/CSRY3sO2qlA" target="_blank">Watch Demo</a>
+                <a href="https://github.com/Jaburas/libya-radio" target="_blank">View on GitHub</a>
+            </div>
+            </div>
+        </article>
+
+        <article class="project">
+            <h3>Ottawa Pathfinder</h3>
 
             <ul class="tags">
                 <li>React</li>
@@ -80,17 +99,24 @@
                 <li>OpenStreetMap</li>
             </ul>
 
-            <a href="https://jaburas.github.io/ottawa-pathfinder/" target="_blank">Live Demo</a>
+            <button class="project-toggle" aria-expanded="false">Show details</button>
+
+            <div class="project-details" hidden>
+            <ul>
+                <li>Built a React and TypeScript route planner over 80,000+ Ottawa intersections from OpenStreetMap.
+                </li>
+                <li>Implemented Dijkstra's algorithm with a custom binary min-heap, plus BFS and DFS.</li>
+                <li>Used Haversine distance to snap clicked map points to their nearest intersections.</li>
+            </ul>
+            <div class="project-links">
+                <a href="https://jaburas.github.io/ottawa-pathfinder/" target="_blank">Live Demo</a>
+                <a href="https://github.com/Jaburas/ottawa-pathfinder" target="_blank">View on GitHub</a>
+            </div>
+            </div>
         </article>
 
         <article class="project">
             <h3>ScamFree</h3>
-
-            <ul>
-                <li>Built a Chrome extension with Node.js REST endpoints to detect phishing emails in Gmail.</li>
-                <li>Trained a Naive Bayes classifier on 500 labeled emails.</li>
-                <li>Improved classification accuracy by debugging false positives.</li>
-            </ul>
 
             <ul class="tags">
                 <li>JavaScript</li>
@@ -98,33 +124,41 @@
                 <li>REST APIs</li>
             </ul>
 
+            <button class="project-toggle" aria-expanded="false">Show details</button>
+
+            <div class="project-details" hidden>
+            <ul>
+                <li>Built a Chrome extension with Node.js REST endpoints to detect phishing emails in Gmail.</li>
+                <li>Trained a Naive Bayes classifier on 500 labeled emails.</li>
+                <li>Improved classification accuracy by debugging false positives.</li>
+            </ul>
             <a href="https://github.com/Jaburas/ScamFree" target="_blank">View on GitHub</a>
+            </div>
         </article>
 
         <article class="project">
             <h3>Community Chat Bot Platform</h3>
-
-            <ul>
-                <li>Developed a self-hosted Python LLM chatbot serving 3,400+ community members.</li>
-                <li>Maintained three months of uptime by resolving reconnection and API rate-limit issues.</li>
-                <li>Developed object-oriented game bots supporting multiple concurrent games.</li>
-            </ul>
 
             <ul class="tags">
                 <li>Python</li>
                 <li>Ollama</li>
                 <li>Linux</li>
             </ul>
+
+            <button class="project-toggle" aria-expanded="false">Show details</button>
+
+            <div class="project-details" hidden>
+            <ul>
+                <li>Developed a self-hosted Python LLM chatbot serving 3,400+ community members.</li>
+                <li>Maintained three months of uptime by resolving reconnection and API rate-limit issues.</li>
+                <li>Developed object-oriented game bots supporting multiple concurrent games.</li>
+            </ul>
+
+            </div>
         </article>
 
         <article class="project">
             <h3>Job Posting Scraper</h3>
-
-            <ul>
-                <li>Automated collection of approximately 30 LinkedIn job postings daily using Python.</li>
-                <li>Scheduled execution every 24 hours using GitHub Actions.</li>
-                <li>Filtered postings by job title, location, and posting date.</li>
-            </ul>
 
             <ul class="tags">
                 <li>Python</li>
@@ -132,18 +166,20 @@
                 <li>CSV</li>
             </ul>
 
+            <button class="project-toggle" aria-expanded="false">Show details</button>
+
+            <div class="project-details" hidden>
+            <ul>
+                <li>Automated collection of approximately 30 LinkedIn job postings daily using Python.</li>
+                <li>Scheduled execution every 24 hours using GitHub Actions.</li>
+                <li>Filtered postings by job title, location, and posting date.</li>
+            </ul>
             <a href="https://github.com/Jaburas/Job-Posting-Scraper" target="_blank">View on GitHub</a>
+            </div>
         </article>
 
         <article class="project">
             <h3>Home Server</h3>
-
-            <ul>
-                <li>Deployed Jellyfin and Immich using Docker Compose on Ubuntu.</li>
-                <li>Configured remote access using Tailscale.</li>
-                <li>Implemented AdGuard Home for network-wide DNS filtering across 12 devices.</li>
-                <li>Improved wired network speeds from 80 Mbps to 900 Mbps.</li>
-            </ul>
 
             <ul class="tags">
                 <li>Ubuntu</li>
@@ -151,6 +187,18 @@
                 <li>Tailscale</li>
                 <li>AdGuard Home</li>
             </ul>
+
+            <button class="project-toggle" aria-expanded="false">Show details</button>
+
+            <div class="project-details" hidden>
+            <ul>
+                <li>Deployed Jellyfin and Immich using Docker Compose on Ubuntu.</li>
+                <li>Configured remote access using Tailscale.</li>
+                <li>Implemented AdGuard Home for network-wide DNS filtering across 12 devices.</li>
+                <li>Improved wired network speeds from 80 Mbps to 900 Mbps.</li>
+            </ul>
+
+            </div>
         </article>
     </section>
 
@@ -208,9 +256,10 @@
     <section id="experience">
         <h2>Experience & Involvement</h2>
 
-
-
-
+        <article class="job">
+            <h3>Software Developer Co-op</h3>
+            <p class="meta">Government of Canada · Jan 2027 – Apr 2027 · Incoming</p>
+        </article>
 
         <article class="job">
             <h3>Makerspace Facilitator</h3>

@@ -14,3 +14,21 @@ navLinks.querySelectorAll("a").forEach(function (link) {
         menuButton.setAttribute("aria-expanded", "false");
     });
 });
+
+// Projects: show only the picture, name and tech until clicked
+document.querySelectorAll(".project").forEach(function (card) {
+    const button = card.querySelector(".project-toggle");
+    const details = card.querySelector(".project-details");
+
+    function toggle() {
+        const open = details.hidden;
+        details.hidden = !open;
+        button.setAttribute("aria-expanded", open);
+        button.textContent = open ? "Hide details" : "Show details";
+    }
+
+    card.addEventListener("click", function (event) {
+        if (event.target.closest("a")) return; // let links work normally
+        toggle();
+    });
+});

@@ -11,10 +11,6 @@ html {
 body {
     margin: 0;
     background-color: #F5EBD8;
-    background-image: radial-gradient(circle,
-            rgba(23, 23, 23, 0.08) 1px,
-            transparent 1px);
-    background-size: 20px 20px;
 
     color: #171717;
     font-family: 'Inter', sans-serif;
@@ -192,8 +188,8 @@ section h2::before {
     border-top-color: #B3262D;
 }
 
-.project:last-child {
-    grid-column: 1 / -1;
+.project:nth-of-type(6) {
+    border-top-color: #648675;
 }
 
 .project:hover {
@@ -201,11 +197,58 @@ section h2::before {
     box-shadow: 6px 6px 0 #171717;
 }
 
+.project {
+    cursor: pointer;
+    align-self: start;
+}
+
 .project h3 {
     font-size: 28px;
     font-weight: 700;
     margin-top: 0;
-    margin-bottom: 15px;
+    margin-bottom: 0;
+}
+
+.project .tags {
+    margin: 15px 0 0;
+}
+
+.project-toggle {
+    align-self: flex-start;
+    margin-top: 18px;
+    padding: 0;
+
+    background: none;
+    border: none;
+    cursor: pointer;
+
+    color: #B3262D;
+    font: inherit;
+    font-weight: bold;
+    font-size: 14px;
+    text-transform: uppercase;
+}
+
+.project-toggle::after {
+    content: " +";
+}
+
+.project-toggle[aria-expanded="true"]::after {
+    content: " −";
+}
+
+.project-details {
+    margin-top: 15px;
+}
+
+.project-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.project-details ul {
+    margin-top: 0;
 }
 
 .project p {
@@ -224,9 +267,6 @@ section h2::before {
     margin-bottom: 10px;
 }
 
-.project .tags {
-    margin-top: auto;
-}
 
 .project a {
     display: inline-block;
@@ -436,7 +476,4 @@ footer p {
         grid-template-columns: 1fr;
     }
 
-    .project:last-child {
-        grid-column: auto;
-    }
 }
